@@ -1,0 +1,50 @@
+{
+  "apiVersion": 2,
+  "name": "jg/smart-faq",
+  "title": "Smart FAQ",
+  "category": "widgets",
+  "icon": "editor-help",
+  "description": "Display searchable, filterable FAQ items from the JG Smart FAQ plugin.",
+  "textdomain": "jg-smart-faq",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"]
+  },
+  "attributes": {
+    "topicIds": {
+      "type": "array",
+      "default": []
+    },
+    "showSearch": {
+      "type": "boolean",
+      "default": true
+    },
+    "showTopicFilters": {
+      "type": "boolean",
+      "default": false
+    },
+    "searchPlaceholder": {
+      "type": "string",
+      "default": "Search FAQs..."
+    },
+    "openFirst": {
+      "type": "boolean",
+      "default": false
+    },
+    "limit": {
+      "type": "number",
+      "default": 0
+    },
+    "orderBy": {
+      "type": "string",
+      "default": "menu_order"
+    },
+    "order": {
+      "type": "string",
+      "default": "ASC"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:../../assets/jg-smart-faq.css",
+  "viewScript": "file:../../assets/jg-smart-faq.js"
+}
